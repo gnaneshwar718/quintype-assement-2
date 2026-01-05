@@ -1,5 +1,5 @@
 .community-section {
-  width: 100%;
+  width: 100vw;
   padding: clamp(2rem, 5vw, 4rem) 0;
 }
 
@@ -89,4 +89,15 @@
   background: transparent;
   border: 1px solid #333;
   cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+  .community-card {
+    max-width: 90%;
+    margin: 0 auto;
+  }
 }

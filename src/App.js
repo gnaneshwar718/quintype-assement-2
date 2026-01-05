@@ -1,20 +1,18 @@
-import Navbar from "./components/Navbar";
-import FirstComponent from "./components/FirstComponent";
+import Navbar from "./components/Navbar/Navbar";
+import FirstComponent from "./components/FirstComponent/FirstComponent";
 import "./App.css";
 import Home from "./pages/Home";
-import { Routes, Route } from "react-router-dom";
+import Footer from "./components/Footer/Footer";
+
 function App() {
    return (
     <>
-
       <div className="header">
-        <FirstComponent />
-        <Navbar />
+        <FirstComponent/>
+        <Navbar/>
       </div>
-
-      <Routes>
-        <Route path="/" element={<Home />} />
-      </Routes>
+      <Home/>
+      <Footer/>
     </>
   );
 }

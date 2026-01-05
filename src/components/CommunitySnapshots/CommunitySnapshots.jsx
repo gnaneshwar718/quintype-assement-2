@@ -1,8 +1,8 @@
 import "./CommunitySnapshots.css";
-import cs1 from "../assets/images/CommunitySnapshotsImages/cs1.jpg";
-import cs2 from "../assets/images/CommunitySnapshotsImages/cs2.jpg";
-import cs3 from "../assets/images/CommunitySnapshotsImages/cs3.jpg";
-import cs4 from "../assets/images/CommunitySnapshotsImages/cs4.jpg";
+import cs1 from "../../assets/images/CommunitySnapshotsImages/cs1.jpg";
+import cs2 from "../../assets/images/CommunitySnapshotsImages/cs2.jpg";
+import cs3 from "../../assets/images/CommunitySnapshotsImages/cs3.jpg";
+import cs4 from "../../assets/images/CommunitySnapshotsImages/cs4.jpg";
 function CommunitySnapshots() {
   return (
     <section className="community-section" aria-labelledby="community-heading">

@@ -1,7 +1,7 @@
 import "./MainSection.css";
-import image1 from "../assets/images/Main/image1.jpg"; 
-import image2 from "../assets/images/Main/image2.jpg"; 
-import image3 from "../assets/images/Main/image3.jpg"; 
+import image1 from "../../assets/images/Main/image1.jpg"; 
+import image2 from "../../assets/images/Main/image2.jpg"; 
+import image3 from "../../assets/images/Main/image3.jpg"; 
 function MainSection() {
   return (
     <section className="articles-wrapper">
